@@ -1,8 +1,9 @@
+<div align="center">
 <p>
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Mariam+%7C+Software+Engineer;Data+Science+%2B+Engineering;AI-Powered+Systems;Real-Time+Analytics+%26+Backend+Architecture&center=true&width=550&height=50">
 </p>
 
-<div align="center">
+
 <h1>Mariam Olupitan Smith</h1>
 <p>
   💻 <strong>Software Engineer | Data Engineering & AI Systems</strong><br/>

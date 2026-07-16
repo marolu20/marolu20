@@ -87,6 +87,10 @@ I’m currently focused on bridging:
 
 **Backend system for tracking baby activities, evolving into a data-driven, AI-powered platform.**
 
+##### Supporting Repositories: 
+  - https://github.com/marolu20/babytrackr-analytics-service
+  - https://github.com/marolu20/baby-trackr-ui
+
 ### Key Focus:
 Currently in active development, focusing on:
 - RESTful API design (Kotlin + Spring Boot)  
